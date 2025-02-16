@@ -85,4 +85,4 @@ For any questions regarding these Terms, please contact us via:
 
 ---
 
-📌 **Quick Access:** [Privacy Policy](https://github.com/Enzo-DevOps/Dario/wiki/Privacy-Policy-of-Dario) | [Terms of Service](terms-of-service.md)  
+📌 **Quick Access:** [Privacy Policy](https://github.com/Enzo-DevOps/Dario/wiki/Privacy-Policy-of-Dario) | [Terms of Service](https://github.com/Enzo-DevOps/Dario/wiki/Terms-of-Service-for-Dario)  
