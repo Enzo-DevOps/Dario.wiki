@@ -86,7 +86,7 @@ If you are in the **European Economic Area (EEA)**, you have the right to:
 - Request corrections or deletions.  
 - Restrict or object to data processing.  
 
-To make a request, contact us at **[your-email@example.com]**.  
+To make a request, contact us at **darioassistanceservice@gmail.com**.  
 
 ### 7.2 CCPA (California Users)  
 Under the **California Consumer Privacy Act (CCPA)**, California residents can:  
@@ -94,7 +94,7 @@ Under the **California Consumer Privacy Act (CCPA)**, California residents can:
 - Ask for data deletion.  
 - Opt out of data processing (though we do not sell data).  
 
-To exercise these rights, contact **[your-email@example.com]**.  
+To exercise these rights, contact **darioassistanceservice@gmail.com**.  
 
 ---
 
