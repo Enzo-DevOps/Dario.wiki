@@ -124,4 +124,4 @@ For any questions or concerns regarding this policy, you can reach us via:
 
 ---
 
-📌 **Quick Access:** [Privacy Policy](privacy-policy.md)  
+📌 **Quick Access:** [Privacy Policy](https://github.com/Enzo-DevOps/Dario/wiki/Privacy-Policy-of-Dario)  
